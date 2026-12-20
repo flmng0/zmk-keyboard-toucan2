@@ -57,6 +57,7 @@
         RESHIFT(qumexm, QUESTION, EXCLAMATION);
         RESHIFT(commsc, COMMA, SEMICOLON);
         RESHIFT(dotcol, DOT, COLON);
+        RESHIFT(bspcdel, BACKSPACE, DELETE);
 
         kk: key_key_hold_tap {
             compatible = "zmk,behavior-hold-tap";
@@ -75,9 +76,9 @@
         base {
             display-name = "BASE";
             bindings = <
-                &none  &kp Q  &kp W  &kp F  &kp P  &kp B    &kp J  &kp L   &kp U    &kp Y    &qumexm   &none
-                &none  &kp A  HRM_R  HRM_S  HRM_T  HRM_G    HRM_M  HRM_N   HRM_E    HRM_I    &kp O     &none
-                &none  &kp Z  &kp X  &kp C  &kp D  &kp V    &kp K  &kp H   &commsc  &dotcol  &kp APOS  &none
+                &kp ESC  &kp Q  &kp W  &kp F  &kp P  &kp B    &kp J  &kp L   &kp U    &kp Y    &qumexm   &bspcdel
+                &none    &kp A  HRM_R  HRM_S  HRM_T  HRM_G    HRM_M  HRM_N   HRM_E    HRM_I    &kp O     &none
+                &none    &kp Z  &kp X  &kp C  &kp D  &kp V    &kp K  &kp H   &commsc  &dotcol  &kp APOS  &none
                             &mo SYM &lt NAV TAB &kp SPACE   &sk LSHIFT &kp RET &mo NUM
             >;
         };
